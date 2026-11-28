@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Cindy Shop - pilihan fashion modern untuk gaya setiap hari.">
+  <meta name="theme-color" content="#b86f52">
+  <title>Cindy Shop | Fashion for Everyday</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">Koleksi pilihan untuk gaya setiap hari · Selamat berbelanja di Cindy Shop</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Cindy Shop beranda">
+      <span class="brand-mark">CS</span>
+      <span><strong>Cindy Shop</strong><small>FASHION & LIFESTYLE</small></span>
+    </a>
+    <nav class="desktop-nav">
+      <a href="#home">Beranda</a><a href="#catalog">Koleksi</a><a href="#about">Tentang</a><a href="#contact">Kontak</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Buka pencarian">⌕</button>
+      <button class="cart-button" id="openCart" aria-label="Buka keranjang">Tas Belanja <span id="cartCount">0</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">NEW SEASON · NEW YOU</p>
+        <h1>Tampil cantik,<br><em>tampil percaya diri.</em></h1>
+        <p class="hero-text">Temukan pilihan fashion yang nyaman, modern, dan mudah dipadukan untuk setiap momen.</p>
+        <a class="primary-btn" href="#catalog">Jelajahi koleksi <span>↗</span></a>
+        <div class="hero-note"><span>✦</span> Curated styles, made for you</div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Ilustrasi koleksi fashion Cindy Shop">
+        <div class="art-circle"></div><div class="art-card art-card-back"></div>
+        <div class="art-card art-card-front"><span>THE</span><strong>STYLE<br>EDIT</strong><small>CINDY SHOP · 2026</small></div>
+        <div class="art-sticker">YOUR<br>STYLE<br>YOUR STORY</div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><span>✧</span><p><b>Curated Collection</b><small>Produk pilihan untukmu</small></p></div>
+      <div><span>♡</span><p><b>Easy Ordering</b><small>Pemesanan via WhatsApp</small></p></div>
+      <div><span>◇</span><p><b>Personal Service</b><small>Layanan ramah dan responsif</small></p></div>
+    </section>
+
+    <section class="catalog-section" id="catalog">
+      <div class="section-heading">
+        <div><p class="eyebrow">FIND YOUR FAVORITE</p><h2>Koleksi <em>Cindy Shop</em></h2></div>
+        <p class="section-subtitle">Pilih gaya yang paling menggambarkan dirimu.</p>
+      </div>
+      <div class="toolbar">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Cari produk..." aria-label="Cari produk"></label>
+        <select id="sortSelect" aria-label="Urutkan produk"><option value="featured">Urutkan: Pilihan</option><option value="low">Harga terendah</option><option value="high">Harga tertinggi</option><option value="name">Nama A–Z</option></select>
+      </div>
+      <div class="category-pills" id="categoryPills"></div>
+      <div class="results-line"><span id="resultCount">Menampilkan produk</span><button id="resetFilters" class="text-button">Reset filter</button></div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="catalog-note">Harga dan nama produk pada katalog awal merupakan contoh. Silakan sesuaikan dengan produk, harga, foto, warna, dan stok sebenarnya sebelum toko dipublikasikan.</p>
+    </section>
+
+    <section class="brand-story" id="about">
+      <div class="story-mark">CS</div>
+      <div><p class="eyebrow">ABOUT CINDY SHOP</p><h2>Style your day.<br><em>Express yourself.</em></h2><p>Cindy Shop hadir untuk menemani gaya sehari-hari melalui pilihan fashion yang simpel, modern, dan mudah dipadukan. Temukan inspirasi gayamu bersama kami.</p></div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p><h2>Ada yang ingin ditanyakan?</h2><p>Hubungi Cindy Shop untuk informasi produk, ukuran, stok, dan pemesanan.</p>
+      <a class="primary-btn" id="contactWhatsapp" target="_blank" rel="noopener">Chat WhatsApp <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">CS</span><span><strong>Cindy Shop</strong><small>FASHION & LIFESTYLE</small></span></a><p>© <span id="year"></span> Cindy Shop. Tampil cantik, tampil percaya diri.</p><a href="#home">Kembali ke atas ↑</a></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Keranjang belanja" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Keranjang</h2></div><button class="close-btn" id="closeCart" aria-label="Tutup">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer"><div class="total-row"><span>Subtotal</span><strong id="cartTotal">Rp0</strong></div><p class="cart-hint">Ongkos kirim dan konfirmasi stok akan dibicarakan melalui WhatsApp.</p><button class="primary-btn checkout-btn" id="checkoutBtn">Checkout via WhatsApp ↗</button></div>
+  </aside>
+
+  <dialog id="productDialog" class="product-dialog">
+    <button class="close-btn dialog-close" id="closeDialog" aria-label="Tutup">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
